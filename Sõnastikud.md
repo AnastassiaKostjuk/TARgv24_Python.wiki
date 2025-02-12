@@ -1,4 +1,5 @@
 Pythonis on sõnastikud (inglise keeles "dictionaries") andmestruktuurid, mis salvestavad andmeid paaridena, kus iga väärtus on seotud võtmega. Sõnastikud võimaldavad kiiret andmete otsimist, lisamist ja muutmist.
+
 Sõnastiku määratlus
 
 Sõnastiku loomiseks kasutatakse järgmisi süntakse:
@@ -9,9 +10,10 @@ sõnastik = {key1: value1, key2: value2, key3: value3}
   *  value1, value2 jne – vastavad väärtused, mis võivad olla mis tahes andmetüübid.
 
 Näiteid:
+
 1. Sõnastiku loomine ja andmete kuvamine
 
-# Sõnastik, kus võtmed on stringid ja väärtused on numbrid
+#Sõnastik, kus võtmed on stringid ja väärtused on numbrid
 isik = {"nimi": "John", "vanus": 25, "linn": "Tallinn"}
 
 print(isik)  # Väljund: {'nimi': 'John', 'vanus': 25, 'linn': 'Tallinn'}
